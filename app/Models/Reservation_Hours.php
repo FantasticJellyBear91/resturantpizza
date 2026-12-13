@@ -13,7 +13,7 @@ class Reservation_Hours extends Model
      return $this->belongsTo(Branch::class);
     }
     public function reservation(): HasMany {
-        return $this->hasMany(Reservation::class);
+        return $this->hasMany(Reservation::class, 'reservation_hours_id');
     }
     protected $table = 'reservation_hours';
 }
