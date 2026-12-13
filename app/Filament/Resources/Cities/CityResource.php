@@ -18,6 +18,12 @@ class CityResource extends Resource
 {
     protected static ?string $model = City::class;
 
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.city');
+    }
+    protected static string|\UnitEnum|null $navigationGroup = 'PhysicalResources';
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'City';

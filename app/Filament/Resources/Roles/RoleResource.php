@@ -18,6 +18,11 @@ class RoleResource extends Resource
 {
     protected static ?string $model = Role::class;
 
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.rolei');
+    }
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'role';

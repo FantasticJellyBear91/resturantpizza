@@ -18,6 +18,17 @@ class ReservationResource extends Resource
 {
     protected static ?string $model = Reservation::class;
 
+
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.reservations');
+    }
+
+    public static function getNavigationGroup(): ?string
+    {
+        return __('messages.orders_and_reservations');
+    }
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'Reservation';

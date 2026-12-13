@@ -20,6 +20,11 @@ class TableResource extends Resource
 
     protected static string|\UnitEnum|null $navigationGroup = 'PhysicalResources';
 
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.table');
+    }
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'Table';

@@ -18,6 +18,11 @@ class UserResource extends Resource
 {
     protected static ?string $model = User::class;
 
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.user');
+    }
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'user';

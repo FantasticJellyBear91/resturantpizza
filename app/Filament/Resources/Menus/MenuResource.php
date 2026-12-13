@@ -18,6 +18,13 @@ class MenuResource extends Resource
 {
     protected static ?string $model = Menu::class;
 
+    protected static string|\UnitEnum|null $navigationGroup = 'Menu Products And Categories';
+
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.menu');
+    }
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'Menu';

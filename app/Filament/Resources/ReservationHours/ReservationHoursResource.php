@@ -22,6 +22,13 @@ class ReservationHoursResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'Reservation_Hours';
 
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.reservationhour');
+    }
+
+    protected static string|\UnitEnum|null $navigationGroup = 'Orders And Reservations';
+
     public static function form(Schema $schema): Schema
     {
         return ReservationHoursForm::configure($schema);

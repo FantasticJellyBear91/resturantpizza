@@ -6,6 +6,7 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Schemas\Components\Utilities\Get;
+use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 use Tiptap\Nodes\Text;
@@ -18,19 +19,25 @@ class BranchesTable
             ->columns([
                 TextColumn::make('city.title')
                     ->numeric()
-                    ->sortable(),
+                    ->sortable()
+                    ->label("شهر"),
                 TextColumn::make('branch_location')
-                    ->searchable(),
+                    ->searchable()
+                    ->label("شعبه"),
                 TextColumn::make('location')
-                    ->searchable(),
+                    ->searchable()
+                    ->label("lan و lat"),
                 TextColumn::make('active')
-                    ->sortable(),
+                    ->sortable()
+                    ->label("فعال"),
                 TextColumn::make('opening_hours')
                     ->searchable()
-                    ->sortable(),
+                    ->sortable()
+                    ->label("ساعت باز"),
                 TextColumn::make('closing_hours')
                     ->searchable()
-                    ->sortable(),
+                    ->sortable()
+                    ->label("ساعت بستن"),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

@@ -18,6 +18,13 @@ class OrderResource extends Resource
 {
     protected static ?string $model = Order::class;
 
+    protected static string|\UnitEnum|null $navigationGroup = 'Orders And Reservations';
+
+    public static function getNavigationLabel(): string
+    {
+        return __('messages.order');
+    }
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'order';
